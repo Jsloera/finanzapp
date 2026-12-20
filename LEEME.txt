@@ -1,0 +1,26 @@
+FINANZAPP - cómo ponerla en tu iPhone (unos 10 minutos, gratis)
+
+PARTE 1: subirla a internet (GitHub Pages)
+1. Entra a github.com con tu cuenta (Jsloera).
+2. Botón "+" arriba a la derecha > "New repository".
+3. Nombre: finanzapp. Déjalo en Public. Marca "Add a README file". Create repository.
+4. En el repositorio: "Add file" > "Upload files".
+5. Descomprime el .zip en tu PC y arrastra TODO lo de adentro
+   (index.html, sw.js, manifest.webmanifest, styles.css, los .js y la carpeta icons).
+   Importante: arrastra los archivos, no la carpeta que los contiene.
+6. Abajo, "Commit changes".
+7. Ve a Settings > Pages. En "Branch" elige main y la carpeta /(root). Save.
+8. Espera 1-2 minutos. Tu app quedará en:
+   https://jsloera.github.io/finanzapp/
+
+PARTE 2: instalarla en el iPhone
+1. Abre ese enlace en SAFARI (tiene que ser Safari, no Chrome).
+2. Botón Compartir (cuadro con flecha) > "Agregar a pantalla de inicio" > Agregar.
+3. Ábrela desde el ícono nuevo. Ya funciona sin internet.
+
+IMPORTANTE
+- Tus datos se guardan solo en el iPhone. Si borras la app, se pierden:
+  usa Ajustes > Exportar y guarda el archivo en Archivos/iCloud (la app te lo recuerda cada semana).
+- Una PWA no manda notificaciones push ni widgets en iPhone.
+- El ícono se fija al instalar. Si cambias el ícono en el futuro, hay que reinstalar.
+- Para actualizar la app: sube los archivos nuevos al repositorio y abre la app con internet.
