@@ -16,6 +16,10 @@ html.gap .nav{bottom:14px}
 html.gap #scroll{padding-bottom:110px;-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 120px),transparent calc(100% - 14px));mask-image:linear-gradient(to bottom,#000 calc(100% - 120px),transparent calc(100% - 14px))}
 html.gap #toast{bottom:98px}
 html.gap .sh{padding-bottom:24px}
+html.st:not(.gap) .nav{bottom:calc(env(safe-area-inset-top) + 14px)}
+html.st:not(.gap) #scroll{padding-bottom:calc(env(safe-area-inset-top) + 110px);-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - env(safe-area-inset-top) - 120px),transparent calc(100% - env(safe-area-inset-top) - 14px));mask-image:linear-gradient(to bottom,#000 calc(100% - env(safe-area-inset-top) - 120px),transparent calc(100% - env(safe-area-inset-top) - 14px))}
+html.st:not(.gap) #toast{bottom:calc(env(safe-area-inset-top) + 98px)}
+html.st:not(.gap) .sh{padding-bottom:calc(env(safe-area-inset-top) + 24px)}
 @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes growY{from{transform:scaleY(0)}to{transform:none}}
