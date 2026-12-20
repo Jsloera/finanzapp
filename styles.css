@@ -8,18 +8,9 @@ button:active{transform:scale(.93)} .tile:active{transform:scale(.96)}
 input,select{font-family:inherit;color:var(--label);outline:none;font-size:17px}
 input[type=date]{min-height:24px}
 h1,h2,h3{margin:0}
-#app{position:fixed;top:0;left:0;right:0;bottom:auto;height:var(--appH,100%);max-width:520px;margin:0 auto;overflow:hidden;background:var(--bg)}
+#app{position:fixed;inset:0;max-width:520px;margin:0 auto;overflow:hidden;background:var(--bg)}
 #scroll{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;padding:calc(env(safe-area-inset-top) + 10px) 16px calc(env(safe-area-inset-bottom) + 130px);scrollbar-width:none;-webkit-overflow-scrolling:touch}
 #scroll::-webkit-scrollbar{display:none}
-#scroll{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 150px),transparent calc(100% - 40px));mask-image:linear-gradient(to bottom,#000 calc(100% - 150px),transparent calc(100% - 40px))}
-html.gap .nav{bottom:14px}
-html.gap #scroll{padding-bottom:110px;-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 120px),transparent calc(100% - 14px));mask-image:linear-gradient(to bottom,#000 calc(100% - 120px),transparent calc(100% - 14px))}
-html.gap #toast{bottom:98px}
-html.gap .sh{padding-bottom:24px}
-html.st:not(.gap) .nav{bottom:calc(env(safe-area-inset-top) + 14px)}
-html.st:not(.gap) #scroll{padding-bottom:calc(env(safe-area-inset-top) + 110px);-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - env(safe-area-inset-top) - 120px),transparent calc(100% - env(safe-area-inset-top) - 14px));mask-image:linear-gradient(to bottom,#000 calc(100% - env(safe-area-inset-top) - 120px),transparent calc(100% - env(safe-area-inset-top) - 14px))}
-html.st:not(.gap) #toast{bottom:calc(env(safe-area-inset-top) + 98px)}
-html.st:not(.gap) .sh{padding-bottom:calc(env(safe-area-inset-top) + 24px)}
 @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes growY{from{transform:scaleY(0)}to{transform:none}}
